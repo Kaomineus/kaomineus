@@ -2,7 +2,21 @@
 <p align="center">
   <img src="WhatsApp GIF 2026-08-14 at 18.03.05.gif" width="100%" alt="Bio Banner" />
 </p>
-
+<div align="center">
+  <table>
+    <tr>
+      <td width="55%" align="left" valign="middle">
+        <a href="https://github.com/Kaomineus">
+          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1000&color=FFFFFF&background=00000000&vCenter=true&multiline=true&width=430&height=140&lines=%3E+user+%3A+Darrel+Mastariztia+Hadi;%3E+role+%3A+Data+Analyst+%26+Backend+Dev;%3E+stack%3A+Python+%7C+SQL+%7C+FastAPI+%7C+Laravel;%3E+origin%3A+Indonesia" alt="Terminal Info" />
+        </a>
+      </td>
+      <td width="45%" align="center" valign="middle">
+        <!-- Ganti src di bawah dengan link/path file GIF animasi network milikmu -->
+        <img src="PATH_ATAU_LINK_GIF_KAMU.gif" alt="Data Network Animation" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 <!-- SECTION C: TECHNOLOGIES -->
 ### Technologies
