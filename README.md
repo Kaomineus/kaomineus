@@ -25,15 +25,18 @@
   <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-<!-- SECTION D: NICHE CONTRIBUTION TELEMETRY -->
-### Activity Telemetry
+<!-- SECTION D: ANIMATED DATA TELEMETRY -->
+### Telemetry &amp; Analytics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kaomineus/Kaomineus/output/github-snake-mono.svg" width="100%" alt="Monochrome Contribution Snake" />
+  <img src="./telemetry-chart.svg" width="100%" alt="Animated Telemetry Chart" />
 </p>
 
+<!-- SECTION E: 3D CONTRIBUTION SKYLINE -->
+### 3D Contribution Topology
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaomineus&bg_color=000000&color=a3a3a3&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=true" width="100%" alt="Telemetry Graph" />
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contribution Graph" />
 </p>
 
 ---
